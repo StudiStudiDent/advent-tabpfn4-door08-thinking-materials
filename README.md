@@ -25,6 +25,8 @@ can flip negative.
 **Models:**
 - `TabPFNRegressor(model_path="v4_default")` — Standard
 - `TabPFNRegressor(model_path="v4_default", thinking_mode=True)` — Thinking
+  (no `thinking_effort` was set, so this runs at the default effort, which the TabPFN docs
+  describe as `medium`; other effort levels were not tested)
 - `XGBRegressor(n_estimators=500, learning_rate=0.05)` — Reference
 
 **Protocol:** Fixed 20% holdout (SEED=42). 3 random seeds per training size.
